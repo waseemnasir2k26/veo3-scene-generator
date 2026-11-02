@@ -30,4 +30,4 @@ For you if: you plan multi-shot Veo 3 videos and want a consistent, structured w
 ---
 
 Need this wired into your business? SkynetLabs builds voice agents, n8n back offices and sites that convert → https://skynetjoe.com
-Contact: info@skynetjoe.com
+Contact: waseem@skynetjoe.com
